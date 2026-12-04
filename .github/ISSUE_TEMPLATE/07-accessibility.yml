@@ -1,0 +1,66 @@
+name: Accessibility issue
+description: Report an accessibility barrier or suggest an accommodation.
+title: "[Accessibility]: "
+labels: ["accessibility"]
+body:
+  - type: input
+    id: four-version
+    attributes:
+      label: Four+ version
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Accessibility category
+      multiple: true
+      options:
+        - Flashing lights
+        - Visual effects
+        - Color differentiation
+        - Camera movement
+        - Motion sensitivity
+        - Horror elements
+        - Sound effects
+        - Text readability
+        - User interface
+        - Controls and keybinds
+        - Timing-based mechanics
+        - Gameplay difficulty
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Accessibility barrier
+      description: Explain the affected feature. Medical information is not required.
+    validations:
+      required: true
+
+  - type: textarea
+    id: impact
+    attributes:
+      label: Gameplay impact
+      description: Explain how this affects your ability to play.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Suggested accommodation
+      description: Suggest alternative controls, settings, effects or mechanics.
+
+  - type: textarea
+    id: settings
+    attributes:
+      label: Existing settings
+      description: Have you tried any relevant accessibility or Four+ settings?
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional information
