@@ -1,0 +1,53 @@
+name: General question
+description: Ask a question about Four+ and its gameplay mechanics.
+title: "[Question]: "
+labels: ["question"]
+body:
+  - type: input
+    id: four-version
+    attributes:
+      label: Four+ version
+      description: Include your version if relevant.
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Question category
+      options:
+        - Getting started
+        - Progression
+        - Crafting and recipes
+        - Items and equipment
+        - Mobs and bosses
+        - Machines and technology
+        - Enchantments
+        - Survival mechanics
+        - World generation
+        - Configuration and game rules
+        - Mod installation
+        - Multiplayer
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      description: Describe what you would like to know.
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Include screenshots or relevant gameplay information.
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: I have searched existing issues for an answer.
+          required: true
