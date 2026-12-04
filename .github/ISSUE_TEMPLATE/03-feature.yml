@@ -1,0 +1,70 @@
+name: Feature suggestion
+description: Suggest a new feature or gameplay improvement.
+title: "[Suggestion]: "
+labels: ["feature request"]
+body:
+  - type: dropdown
+    id: category
+    attributes:
+      label: Feature category
+      options:
+        - Items and equipment
+        - Blocks and building
+        - Mobs and bosses
+        - Combat
+        - World generation
+        - Structures and exploration
+        - Dimensions
+        - Machines and technology
+        - Magic and enchantments
+        - Progression
+        - Survival mechanics
+        - World events
+        - Quality of life
+        - Visuals and sounds
+        - Configuration
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Feature suggestion
+      description: Describe the feature you would like added.
+    validations:
+      required: true
+
+  - type: textarea
+    id: purpose
+    attributes:
+      label: Purpose
+      description: How would this improve Four+?
+    validations:
+      required: true
+
+  - type: textarea
+    id: implementation
+    attributes:
+      label: Suggested implementation
+      description: Describe possible mechanics, recipes or behavior.
+
+  - type: textarea
+    id: progression
+    attributes:
+      label: Progression and balance
+      description: Where should this feature fit into progression?
+
+  - type: textarea
+    id: references
+    attributes:
+      label: References or inspiration
+      description: Include images, concepts or examples.
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: I have searched for similar suggestions.
+          required: true
