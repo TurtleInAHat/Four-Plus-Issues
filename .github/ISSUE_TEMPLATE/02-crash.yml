@@ -1,0 +1,89 @@
+name: Crash report
+description: Report a crash, freeze or failure to launch.
+title: "[Crash]: "
+labels: ["crash"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please provide your crash report or latest.log.
+        Remove personal information before uploading logs.
+
+  - type: input
+    id: four-version
+    attributes:
+      label: Four+ version
+      placeholder: "2.0.0"
+    validations:
+      required: true
+
+  - type: input
+    id: minecraft-version
+    attributes:
+      label: Minecraft version
+    validations:
+      required: true
+
+  - type: input
+    id: neoforge-version
+    attributes:
+      label: NeoForge version
+    validations:
+      required: true
+
+  - type: dropdown
+    id: crash-stage
+    attributes:
+      label: When does the crash occur?
+      options:
+        - Starting Minecraft
+        - Creating a world
+        - Loading a world
+        - Joining a server
+        - During gameplay
+        - Changing dimensions
+        - Exiting a world
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Crash description
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+
+  - type: textarea
+    id: crash-log
+    attributes:
+      label: Crash report or latest.log
+      description: Drag and drop your log file here.
+    validations:
+      required: true
+
+  - type: textarea
+    id: mods
+    attributes:
+      label: Installed mods
+      description: Provide your mod list and versions.
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional information
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: I have searched for similar crash reports.
+          required: true
