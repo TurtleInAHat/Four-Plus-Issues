@@ -1,0 +1,111 @@
+name: Performance issue
+description: Report FPS drops, server lag or excessive resource usage.
+title: "[Performance]: "
+labels: ["performance"]
+body:
+  - type: input
+    id: four-version
+    attributes:
+      label: Four+ version
+    validations:
+      required: true
+
+  - type: input
+    id: minecraft-version
+    attributes:
+      label: Minecraft version
+    validations:
+      required: true
+
+  - type: input
+    id: neoforge-version
+    attributes:
+      label: NeoForge version
+    validations:
+      required: true
+
+  - type: dropdown
+    id: issue-type
+    attributes:
+      label: Performance issue type
+      options:
+        - Low FPS
+        - Frame drops or stuttering
+        - Low server TPS
+        - High memory usage
+        - High CPU usage
+        - Slow chunk generation
+        - Slow world loading
+        - Slow startup
+        - Freezing
+        - Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Environment
+      options:
+        - Singleplayer
+        - Multiplayer
+        - Dedicated server
+        - Both
+    validations:
+      required: true
+
+  - type: textarea
+    id: hardware
+    attributes:
+      label: System specifications
+      placeholder: |
+        CPU:
+        GPU:
+        Total RAM:
+        Allocated RAM:
+        Operating system:
+    validations:
+      required: true
+
+  - type: textarea
+    id: measurements
+    attributes:
+      label: Performance measurements
+      placeholder: |
+        Normal FPS:
+        Affected FPS:
+        TPS:
+        MSPT:
+        Memory usage:
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Issue description
+      description: Explain when and where performance decreases.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+
+  - type: textarea
+    id: settings
+    attributes:
+      label: Game settings
+      description: Render distance, simulation distance, shaders and relevant Four+ settings.
+
+  - type: textarea
+    id: mods
+    attributes:
+      label: Other installed mods
+
+  - type: textarea
+    id: profiler
+    attributes:
+      label: Profiler results or logs
+      description: Include Spark reports or other profiling information if available.
