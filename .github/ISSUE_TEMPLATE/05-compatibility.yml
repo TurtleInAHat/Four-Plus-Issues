@@ -1,0 +1,94 @@
+name: Mod compatibility
+description: Report incompatibility or request integration with another mod.
+title: "[Compatibility]: "
+labels: ["compatibility"]
+body:
+  - type: input
+    id: four-version
+    attributes:
+      label: Four+ version
+    validations:
+      required: true
+
+  - type: input
+    id: minecraft-version
+    attributes:
+      label: Minecraft version
+    validations:
+      required: true
+
+  - type: input
+    id: neoforge-version
+    attributes:
+      label: NeoForge version
+    validations:
+      required: true
+
+  - type: input
+    id: mod-name
+    attributes:
+      label: Other mod name
+    validations:
+      required: true
+
+  - type: input
+    id: mod-version
+    attributes:
+      label: Other mod version
+    validations:
+      required: true
+
+  - type: input
+    id: mod-link
+    attributes:
+      label: Other mod's project page
+      description: CurseForge, Modrinth or GitHub link.
+
+  - type: dropdown
+    id: compatibility-type
+    attributes:
+      label: Compatibility type
+      options:
+        - Game crash
+        - Broken functionality
+        - Conflicting mechanics
+        - Recipe or progression conflict
+        - Rendering issue
+        - Performance issue
+        - Requested integration
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Explain the conflict or requested integration.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected compatibility behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Logs, screenshots or additional information
+
+  - type: checkboxes
+    id: testing
+    attributes:
+      label: Troubleshooting
+      options:
+        - label: I tested with only Four+, the affected mod and their required dependencies.
+        - label: I checked whether both mods are up to date.
