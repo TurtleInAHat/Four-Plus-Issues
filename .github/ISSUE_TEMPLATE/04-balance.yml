@@ -1,0 +1,92 @@
+name: Gameplay balance
+description: Report a mechanic that negatively affects intended gameplay.
+title: "[Balance]: "
+labels: ["balance"]
+body:
+  - type: input
+    id: four-version
+    attributes:
+      label: Four+ version
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Balance category
+      options:
+        - Weapons and tools
+        - Armor and equipment
+        - Mobs and bosses
+        - Recipes and crafting
+        - Resource availability
+        - Loot and rewards
+        - Progression
+        - Difficulty scaling
+        - Survival mechanics
+        - Machines
+        - Enchantments
+        - World events
+        - Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: progression
+    attributes:
+      label: Affected progression stage
+      options:
+        - Early game
+        - Mid game
+        - Pre-Nether
+        - Nether
+        - Pre-End
+        - End
+        - Post-End
+        - All stages
+        - Not applicable
+    validations:
+      required: true
+
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Nature of the imbalance
+      options:
+        - Too powerful
+        - Too weak
+        - Too difficult
+        - Too easy
+        - Too expensive
+        - Too cheap
+        - Too common
+        - Too rare
+        - Progression inconsistency
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Balance concern
+      description: Explain the affected mechanic and why it is unbalanced.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Suggested adjustment
+      description: Describe how you would change the mechanic.
+
+  - type: textarea
+    id: configuration
+    attributes:
+      label: Difficulty, game rules and configuration
+      description: Include relevant settings or other contributing factors.
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Supporting evidence
